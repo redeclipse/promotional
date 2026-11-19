@@ -15,9 +15,9 @@ Among the things you can enjoy in Red Eclipse are:
 * Agile gameplay which includes impulse dashing, wall running/kicking, melee attacks, and a jetpack mutator.
 * The builtin editor from Cube Engine 2 that allows you to cooperatively edit maps online in real time.
 
-If you like the game, please consider helping us raise the AU$294 for the creation of our new player model, which we have freely licensed under CC-BY-SA. Donate at our website, http://www.redeclipse.net/donate
+If you like the game, please consider helping us raise the AU$294 for the creation of our new player model, which we have freely licensed under CC-BY-SA. Donate at our website, http://redeclipse.net/donate
 
 We hope you enjoy playing it as much as we've enjoyed creating it.
 
 Red Eclipse
-http://www.redeclipse.net/
+http://redeclipse.net/
